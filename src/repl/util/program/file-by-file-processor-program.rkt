@@ -29,11 +29,6 @@
   (fh))
 
 (define (process-files files fp fh read-files?)
-  ;; Runs file-processing function on supplied list of files.
-  ;; files: list of files to run function on
-  ;; fp: file-processing function
-  ;; fh: finished handler. If non-null, runs after the last file in the list was processed.
-  ;; read-files?: if true, read files from disk. Otherwise, current-input-port (stdin)
   (for ([f files])
     (if read-files?
         (read-and-process-file f fp)

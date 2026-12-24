@@ -1,11 +1,10 @@
-#lang typed/racket/base
+#lang racket/base
 
 (require (for-syntax racket/base)
          racket/class)
 
 (provide help-function)
 
-(: print-methods (->  (List String) Void))
 (define (print-methods methods)
   (displayln "Methods:")
   (for ([m methods])
