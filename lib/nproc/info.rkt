@@ -1,0 +1,10 @@
+#lang info
+(define collection "nproc")
+(define deps '("base"))
+(define build-deps '("scribble-lib" "racket-doc" "rackunit-lib"))
+(define scribblings '(("scribblings/nproc.scrbl" ())))
+(define pkg-desc "A very simple wrapper for num_processors in gnulib's nproc module.")
+(define version "0.0")
+(define pre-install-collection "private/install.rkt")
+(define compile-omit-files '("private/install.rkt"))
+(define pkg-authors '(David Wilson))

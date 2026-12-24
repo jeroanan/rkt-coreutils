@@ -5,7 +5,7 @@
 
 (provide nproc)
 
-(require nproc)
+(require "../../lib/nproc/main.rkt")
 
 (define nproc
   (λ ()
