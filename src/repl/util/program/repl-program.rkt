@@ -1,10 +1,12 @@
 #lang racket/base
 
-; Copyright 2020 David Wilson
+; Copyright 2020, 2026 David Wilson
 ; See COPYING for details
-(require racket/class)
+(require 
+  typed/racket/base
+  racket/class)
 
-(provide (all-from-out racket/base)
+(provide (all-from-out typed/racket/base)
          (all-from-out racket/class)
          (all-from-out "../help.rkt")
          (all-from-out "../member.rkt")
